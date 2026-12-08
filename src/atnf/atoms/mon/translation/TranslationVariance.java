@@ -22,7 +22,7 @@ import atnf.atoms.util.Angle;
  * 
  * <P>
  * Expects one "init" argument, which is the period of time (seconds) to buffer data for
- * in order to measure the variance.  If not specified, 60 secondsis the default period.
+ * in order to measure the variance.  If not specified, 60 seconds is the default period.
  * 
  * @author David Brodrick
  * @version $Id: TranslationVariance.java,v 1.4 2004/10/06 23:20:15 bro764 Exp $
