@@ -300,7 +300,7 @@ java -DIce.MessageSizeMax=32768 -cp ${jarname} atnf.atoms.mon.gui.MonFrame
       <file name="javax.activation-1.2.0.jar"/>
       <!-- org.tinyradius: util.RADIUSAuthenticator. commons-logging is needed
            by TinyRadius -->
-      <file name="TinyRadius-1.0.jar"/>
+      <file name="tinyradius-1.1.4-20220202.054325-1.jar"/>
       <file name="commons-logging.jar"/>
       <!-- org.apache.commons.daemon: DaemonWrapper -->
       <file name="commons-daemon-1.0.3.jar"/>
